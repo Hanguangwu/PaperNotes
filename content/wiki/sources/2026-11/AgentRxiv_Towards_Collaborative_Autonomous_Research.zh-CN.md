@@ -11,10 +11,10 @@ paper_type: method
 paper_url: https://arxiv.org/pdf/2503.18102
 code: https://AgentRxiv.github.io
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 read_month: "2026-11"
 month_status: "done"
-tags: [papers/AI, papers/llm-agent, papers/autonomous-research, papers/multi-agent]
+tags: [papers/ai, papers/llm-agent, papers/autonomous-research, papers/multi-agent]
 cssclasses: [paper]
 ---
 

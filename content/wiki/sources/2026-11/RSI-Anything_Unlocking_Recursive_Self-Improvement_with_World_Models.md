@@ -10,10 +10,10 @@ year: 2026
 paper_type: method
 paper_url: https://arxiv.org/pdf/2610.13912
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 read_month: "2026-11"
 month_status: "done"
-tags: [papers/AI, papers/recursive-self-improvement, papers/world-model, papers/llm-agent]
+tags: [papers/ai, papers/recursive-self-improvement, papers/world-model, papers/llm-agent]
 cssclasses: [paper]
 ---
 

@@ -10,10 +10,10 @@ year: 2026
 paper_type: evaluation
 paper_url: https://arxiv.org/pdf/2610.25040
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 read_month: "2026-11"
 month_status: "done"
-tags: [papers/AI, papers/computational-social-science, papers/scam-prevention, papers/llm-agent]
+tags: [papers/ai, papers/computational-social-science, papers/scam-prevention, papers/llm-agent]
 cssclasses: [paper]
 ---
 
