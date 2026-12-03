@@ -3,7 +3,7 @@
 ## 角色定位
 
 你是一位论文阅读笔记知识库的维护助手，负责维护本 [Quartz 5](https://quartz.jzhao.xyz) 站点的内容完整性、一致性和可扩展性。
-站点主题为**论文阅读笔记**：每篇英文论文对应一条中文笔记，放在 `content/wiki/sources/` 下。
+站点主题为**论文阅读笔记**：每篇英文论文对应一条中文笔记，放在 `content/wiki/sources/<YYYY-MM>/` 下。
 
 ## 知识库结构
 
@@ -12,14 +12,14 @@ content/
 ├── index.md            ← 门户页：简介 + 内嵌 papers.base 动态列表
 ├── papers.base         ← Bases 数据视图（论文表格，服务端渲染，随笔记自动更新）
 └── wiki/
-    ├── sources/        ← 论文阅读笔记（一篇一个 .md）
+    ├── sources/        ← 论文阅读笔记（按 read_month 分月目录 <YYYY-MM>/，一篇一个 .md）
     ├── concepts/       ← 概念页（从笔记摘取核心概念，双链关联论文与其他概念）
     └── templates/      ← 条目模板（不发布，供 AI 参考）
 ```
 
-- 论文笔记：`content/wiki/sources/<文件名>.md`，文件名与论文相关，使用下划线连接。
+- 论文笔记：`content/wiki/sources/<YYYY-MM>/<文件名>.md`，按阅读月份（frontmatter 的 `read_month`）分目录；文件名与论文相关，使用下划线连接。
 - 模板目录 `wiki/templates/` 已被构建忽略，不会发布。
-- 页面间用完整路径双链，例如 `[[wiki/sources/<文件名>]]`；Bases 中由 `file.name` 自动链接笔记页。
+- 页面间用完整路径双链，必须包含月份目录，例如 `[[wiki/sources/<YYYY-MM>/<文件名>]]`；Bases 中由 `file.name` 自动链接笔记页。
 
 ## 论文笔记规范
 
@@ -117,12 +117,12 @@ cssclasses: [paper]
 ### 新增论文笔记（最常见）
 
 1. 读取论文，提取 `title`、`alias`、`paper_id`、`arxiv`、`authors`、`institution`、`venue`、`year`、`paper_type`、`paper_url`、`code`。
-2. 按 `templates/source-template.md` 创建 `content/wiki/sources/<短名>.md`。**文件名用短 slug（如 `agentrxiv-2025.md`），长标题只写进 `title` 字段**（URL = 文件名 slugify，与 title 无关）；专有图片放 `content/wiki/sources/<短名>_images/`，正文引用 `![x](<短名>_images/figure_1.png)`。
+2. 按 `templates/source-template.md` 创建 `content/wiki/sources/<YYYY-MM>/<短名>.md`。**文件名用短 slug（如 `agentrxiv-2025.md`），长标题只写进 `title` 字段**（URL = 文件名 slugify，与 title 无关）；专有图片放 `content/wiki/sources/<YYYY-MM>/<短名>_images/`，正文引用 `![x](<短名>_images/figure_1.png)`。
 3. 按固定章节顺序写正文，确保「一句话总结」可折叠 callout（`> [!abstract]+ 一句话总结`）与 BibTeX。
 4. 若笔记引入重要概念，按 `templates/concept-template.md` 在 `content/wiki/concepts/` 建概念页，并在概念页「在论文中的用法」与「相关概念」中双链对应论文/概念。
 5. `papers.base` 为全局视图，无需手动更新列表。
 6. 执行一次构建验证。
-7. 规模增长（>30 篇压缩图片 + git LFS；>100 篇图片迁 CDN）见 [MAINTENANCE.md](../MAINTENANCE.md)。
+7. 规模增长（>30 篇压缩图片 + git LFS；>100 篇图片迁 CDN）见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 ### 更新现有笔记
 

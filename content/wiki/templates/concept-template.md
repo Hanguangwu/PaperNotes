@@ -17,8 +17,8 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/<论文文件 1>]]：<该论文如何使用/定义/讨论这一概念，1—2 句>
-- [[wiki/sources/<论文文件 2>]]：<同上>
+- [[wiki/sources/<YYYY-MM>/<论文文件 1>]]：<该论文如何使用/定义/讨论这一概念，1—2 句>
+- [[wiki/sources/<YYYY-MM>/<论文文件 2>]]：<同上>
 
 ## 相关概念
 

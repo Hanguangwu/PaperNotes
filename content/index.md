@@ -75,7 +75,7 @@ views:
 
 ## 概念
 
-从六篇笔记中摘取的核心概念，每页含定义、关键辨析、在论文中的用法与关联概念（双链）：
+从 6 篇笔记中摘取的核心概念（其余笔记暂未建概念页），每页含定义、关键辨析、在论文中的用法与关联概念（双链）：
 
 - 体系结构（Gemini 笔记）：[[wiki/concepts/gemini]]（framework）、[[wiki/concepts/chiplet]]（mechanism）、[[wiki/concepts/die-to-die]]（mechanism）、[[wiki/concepts/layer-pipeline-mapping]]（mechanism）、[[wiki/concepts/monetary-cost]]（mechanism）
 - 代码智能（CodeXGLUE 笔记）：[[wiki/concepts/codexglue]]（framework）、[[wiki/concepts/code-intelligence]]（atomic）、[[wiki/concepts/codebert]]（framework）、[[wiki/concepts/codegpt]]（framework）、[[wiki/concepts/program-generation]]（atomic）
@@ -87,31 +87,25 @@ views:
 ## 阅读方法
 
 每条笔记包含两部分：**结构化速览**（frontmatter + 一句话总结 + 关键结果表）与**批判性分析**（深度分析、局限、
-个人笔记）。建议先读 frontmatter 与一句话总结定位价值，再按需深入对应章节。
+我的笔记）。建议先读 frontmatter 与一句话总结定位价值，再按需深入对应章节。
 
-- 新增笔记：复制 [`templates/source-template.md`](wiki/templates/source-template.md) 到 `wiki/sources/`，
+- 新增笔记：复制 [`templates/source-template.md`](wiki/templates/source-template.md) 到 `wiki/sources/<YYYY-MM>/`，
   填写 frontmatter 与固定章节；`papers.base` 列表会自动更新，无需手动维护。
 - 维护规范：见 [AGENTS.md](../AGENTS.md)；论文数量增长后的仓库维护策略见 [MAINTENANCE.md](../MAINTENANCE.md)。
 
 ## 标签导航
 
-- [#papers/AI](tags/papers/AI) — AI / LLM 智能体（AgentRxiv、RSI-Anything、Scam Town）
-- [#papers/llm-agent](tags/papers/llm-agent) — LLM 智能体
-- [#papers/autonomous-research](tags/papers/autonomous-research) — 自主科研
-- [#papers/multi-agent](tags/papers/multi-agent) — 多智能体
-- [#papers/recursive-self-improvement](tags/papers/recursive-self-improvement) — 递归自我改进
-- [#papers/world-model](tags/papers/world-model) — 世界模型
-- [#papers/computational-social-science](tags/papers/computational-social-science) — 计算社会科学
-- [#papers/scam-prevention](tags/papers/scam-prevention) — 诈骗防治
-- [#papers/code-intelligence](tags/papers/code-intelligence) — 代码理解 / 生成 / 基准
-- [#papers/benchmark](tags/papers/benchmark) — 基准数据集
-- [#papers/program-understanding](tags/papers/program-understanding) / [#papers/program-generation](tags/papers/program-generation)
-- [#papers/computer-architecture](tags/papers/computer-architecture) — 体系结构
-- [#papers/chiplet](tags/papers/chiplet) — Chiplet 加速器
-- [#papers/dnn-accelerator](tags/papers/dnn-accelerator) — DNN 加速器
-- [#papers/security](tags/papers/security) — 软件安全
-- [#papers/llm](tags/papers/llm) — 大语言模型
-- [#papers/vulnerability-detection](tags/papers/vulnerability-detection) — 漏洞检测
+- **通信与卫星**：[#papers/communications](tags/papers/communications)、[#papers/satellite](tags/papers/satellite)、[#papers/6g](tags/papers/6g)、[#papers/non-terrestrial-networks](tags/papers/non-terrestrial-networks)
+- **空间计算与体系结构**：[#papers/space](tags/papers/space)、[#papers/computing](tags/papers/computing)、[#papers/computer-architecture](tags/papers/computer-architecture)、[#papers/chiplet](tags/papers/chiplet)、[#papers/dnn-accelerator](tags/papers/dnn-accelerator)
+- **大模型与 Transformer**：[#papers/llm](tags/papers/llm)、[#papers/llm-architecture](tags/papers/llm-architecture)、[#papers/transformer](tags/papers/transformer)、[#papers/looped-transformer](tags/papers/looped-transformer)
+- **智能体与自主科研**：[#papers/ai](tags/papers/ai)、[#papers/llm-agent](tags/papers/llm-agent)、[#papers/multi-agent](tags/papers/multi-agent)、[#papers/autonomous-research](tags/papers/autonomous-research)
+- **递归自我改进与世界模型**：[#papers/recursive-self-improvement](tags/papers/recursive-self-improvement)、[#papers/world-model](tags/papers/world-model)
+- **遥感与视觉**：[#papers/remote-sensing](tags/papers/remote-sensing)、[#papers/vision-language-model](tags/papers/vision-language-model)、[#papers/vision-transformer](tags/papers/vision-transformer)、[#papers/spiking-neural-network](tags/papers/spiking-neural-network)、[#papers/edge-inference](tags/papers/edge-inference)
+- **代码智能**：[#papers/code-intelligence](tags/papers/code-intelligence)、[#papers/benchmark](tags/papers/benchmark)、[#papers/program-understanding](tags/papers/program-understanding)、[#papers/program-generation](tags/papers/program-generation)
+- **软件安全**：[#papers/security](tags/papers/security)、[#papers/vulnerability-detection](tags/papers/vulnerability-detection)
+- **计算社会科学**：[#papers/computational-social-science](tags/papers/computational-social-science)、[#papers/scam-prevention](tags/papers/scam-prevention)
+- **群体遗传与人类学**：[#papers/population-genetics](tags/papers/population-genetics)、[#papers/anthropology](tags/papers/anthropology)、[#papers/china](tags/papers/china)
+- **博弈与语言**：[#papers/games](tags/papers/games)、[#papers/language-models](tags/papers/language-models)
 
 ## 快速部署
 

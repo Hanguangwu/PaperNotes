@@ -10,11 +10,11 @@ content/
 ├── index.md                 ← 门户页：简介 + 全部论文动态列表（内嵌 base）
 ├── papers.base              ← Bases 数据视图（论文表格，服务端渲染，随笔记自动更新）
 └── wiki/
-    ├── sources/             ← 论文阅读笔记（一篇一个 Markdown 文件）
+    ├── sources/             ← 论文阅读笔记（按 read_month 分月目录 <YYYY-MM>/，一篇一个 Markdown 文件）
+    │   └── 2026-11/         ← 例：按月份分组
+    ├── concepts/            ← 概念页（双链关联论文与其他概念）
     └── templates/           ← 条目模板（不发布，供 AI/人工参考）
         ├── source-template.md   ← 论文笔记模板（主要使用）
-        ├── person-template.md
-        ├── work-template.md
         └── concept-template.md
 ```
 
@@ -42,7 +42,7 @@ content/
 ## 正文章节（固定顺序）
 
 ```
-> [!abstract] 一句话总结
+> [!abstract]+ 一句话总结
 ## 原文摘要（译）
 ## 研究问题
 ## 核心贡献
@@ -74,7 +74,9 @@ npx quartz build --serve
 npx quartz build
 ```
 
-## 部署（Vercel）
+## 部署（GitHub Pages / Vercel）
+
+> 本仓库已配置 GitHub Actions：push 到 `main` 即自动构建并发布到 GitHub Pages（`.github/workflows/quartz-gh-pages.yml`）。以下为 Vercel 备选方案。
 
 > 本仓库**没有** `vercel.json`（Quartz 5 模板默认不生成）；Vercel 对「无框架、无 vercel.json」的仓库
 > 默认 Build Command 为 `npm run build`，但本包没有该 script，**必须手动配置**（或见下方 vercel.json 方案）。
@@ -106,7 +108,7 @@ npx quartz build
 **部署后必做：改 `baseUrl`**
 
 1. 把 `quartz.config.yaml` 的 `baseUrl` 改成 Vercel 分配的实际域名（**不带协议**，如 `papers-notes.vercel.app`），再 Redeploy。
-   - `baseUrl` 影响：内部链接、sitemap、OG 图片地址。当前值是 `humanwiki.vercel.app`，换新域必须改。
+   - `baseUrl` 影响：内部链接、sitemap、OG 图片地址。当前值是 `papernotes.zwzhang.com`，换新域必须改。
 2. 私有仓库走 Vercel 免费版即可，不依赖 GitHub Pages 的付费限制。
 
 ### 自定义域名

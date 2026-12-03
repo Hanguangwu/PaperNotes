@@ -3,18 +3,17 @@
 ## 现状（单仓库、静态构建）
 
 - 站点基于 Quartz 5：`npx quartz build` 全量重建 `public/`，构建成本 = O(笔记数)。
-  当前 9 篇笔记 + 13 个概念约 3–12s；**几百篇以内无需改架构**，瓶颈不会出现在构建上。
-- 图片随仓库走：`content/wiki/sources/<slug>_images/`（AgentRxiv 6 张、Scam Town 6 张）+
-  `content/wiki/sources/DeepPaperNote_output/images/`（RSI 图）。
-  图片会被 Quartz `Assets` 插件**按路径原样拷贝**到 `public/`，页面引用相对路径。
+  当前 13 篇笔记 + 20 个概念约 3–12s；**几百篇以内无需改架构**，瓶颈不会出现在构建上。
+- 图片随仓库走：若某篇笔记有专有图，放在 `content/wiki/sources/<YYYY-MM>/<slug>_images/`，
+  正文以相对路径引用；图片会被 Quartz `Assets` 插件**按路径原样拷贝**到 `public/`。
 
 ## 增长策略（按阶段）
 
 ### 阶段 1：~30 篇（现在到不久后）
 
-- 什么都不用做。保持一篇一目录的结构：
-  - `wiki/sources/<slug>.md`
-  - `wiki/sources/<slug>_images/`（该论文专有图）
+- 什么都不用做。保持按月目录、一篇一文件的结构：
+  - `wiki/sources/<YYYY-MM>/<slug>.md`
+  - `wiki/sources/<YYYY-MM>/<slug>_images/`（该论文专有图，如有）
 - 新增论文：复制模板 → 写 frontmatter → 图放 `<slug>_images/`，引用 `![x](<slug>_images/figure_1.png)`。
 - 唯一需要留意的：**文件名长度**（见下节「URL 与文件名」）。
 
