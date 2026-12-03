@@ -49,15 +49,6 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: "本月在读"
-    filters:
-      and:
-        - 'file.hasProperty("read_month")'
-        - 'note.read_month == today().format("YYYY-MM")'
-        - 'note.month_status == "reading"'
-    order:
-      - file.name
-  - type: table
     name: "最近阅读"
     limit: 10
     order:
