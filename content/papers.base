@@ -53,7 +53,7 @@ views:
     filters:
       and:
         - 'file.hasProperty("read_month")'
-        - 'note.read_month == today().date().format("YYYY-MM")'
+        - 'note.read_month == today().format("YYYY-MM")'
         - 'note.month_status == "reading"'
     order:
       - file.name
