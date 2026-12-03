@@ -3,7 +3,7 @@ id: concept:gemini
 type: concept
 title: Gemini（架构-映射协同探索框架）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/chiplet, papers/dnn-accelerator, papers/computer-architecture]
@@ -18,7 +18,7 @@ Gemini 是面向大规模 DNN [[wiki/concepts/chiplet]] 加速器的架构与映
 
 ## 在论文中的用法
 
-- [[wiki/sources/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：框架本身是该工作的核心贡献，已开源（GitHub: SET-Scheduling-Project/GEMINI-HPCA2024）。
+- [[wiki/sources/2026-11/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：框架本身是该工作的核心贡献，已开源（GitHub: SET-Scheduling-Project/GEMINI-HPCA2024）。
 
 ## 相关概念
 

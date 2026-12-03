@@ -3,7 +3,7 @@ id: concept:world-model
 type: concept
 title: 预测世界模型（World Model）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: atomic
 tags: [type/concept, papers/world-model, papers/llm-agent]
@@ -18,8 +18,8 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/RSI-Anything_Unlocking_Recursive_Self-Improvement_with_World_Models]]：世界模型预测引导动作/数据选择；固定世界模型时代码修复成功率 26.3% → 29.2%，世界模型适应后 → 31.2%（在线调用次数相当）。
-- [[wiki/sources/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：其「共享预印本」可视为跨实验室的知识预测/检索层，与单系统内的世界模型互补。
+- [[wiki/sources/2026-11/RSI-Anything_Unlocking_Recursive_Self-Improvement_with_World_Models]]：世界模型预测引导动作/数据选择；固定世界模型时代码修复成功率 26.3% → 29.2%，世界模型适应后 → 31.2%（在线调用次数相当）。
+- [[wiki/sources/2026-11/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：其「共享预印本」可视为跨实验室的知识预测/检索层，与单系统内的世界模型互补。
 
 ## 相关概念
 

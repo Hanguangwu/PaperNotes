@@ -3,7 +3,7 @@ id: concept:program-generation
 type: concept
 title: 程序生成（Program Generation）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: atomic
 tags: [type/concept, papers/program-generation, papers/code-intelligence]
@@ -18,7 +18,7 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：四类任务中的「文本–代码」「代码–代码（生成类）」任务族，基线为 [[wiki/concepts/codegpt]] 与 Encoder-Decoder。
+- [[wiki/sources/2026-11/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：四类任务中的「文本–代码」「代码–代码（生成类）」任务族，基线为 [[wiki/concepts/codegpt]] 与 Encoder-Decoder。
 
 ## 相关概念
 

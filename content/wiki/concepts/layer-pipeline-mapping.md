@@ -3,7 +3,7 @@ id: concept:layer-pipeline-mapping
 type: concept
 title: Layer-Pipeline（LP）映射
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: mechanism
 tags: [type/concept, papers/dnn-accelerator, papers/computer-architecture]
@@ -18,7 +18,7 @@ Layer-Pipeline（LP）映射是把 DNN 的多层在空间上同时映射到加�
 
 ## 在论文中的用法
 
-- [[wiki/sources/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：定义 LP 空间映射的 Layer-centric 编码，与可配置硬件模板联合搜索；基线采用 SOTA Tangram LP 映射。
+- [[wiki/sources/2026-11/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：定义 LP 空间映射的 Layer-centric 编码，与可配置硬件模板联合搜索；基线采用 SOTA Tangram LP 映射。
 
 ## 相关概念
 

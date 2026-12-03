@@ -3,7 +3,7 @@ id: concept:recursive-self-improvement
 type: concept
 title: 递归自我改进（RSI）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: mechanism
 tags: [type/concept, papers/recursive-self-improvement, papers/llm-agent]
@@ -18,8 +18,8 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/RSI-Anything_Unlocking_Recursive_Self-Improvement_with_World_Models]]：提出领域通用的 RSI 框架，在代码修复、GUI、实验室规划、反应优化与免疫科学端到端应用中验证递归收益。
-- [[wiki/sources/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：从「共享预印本 + 跨代检索」角度实现研究智能体的代际递增，是 RSI 在科研协作场景的实例。
+- [[wiki/sources/2026-11/RSI-Anything_Unlocking_Recursive_Self-Improvement_with_World_Models]]：提出领域通用的 RSI 框架，在代码修复、GUI、实验室规划、反应优化与免疫科学端到端应用中验证递归收益。
+- [[wiki/sources/2026-11/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：从「共享预印本 + 跨代检索」角度实现研究智能体的代际递增，是 RSI 在科研协作场景的实例。
 
 ## 相关概念
 

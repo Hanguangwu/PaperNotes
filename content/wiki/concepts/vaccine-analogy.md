@@ -3,7 +3,7 @@ id: concept:vaccine-analogy
 type: concept
 title: 疫苗类比（诈骗教育作为可传播疫苗）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: mechanism
 tags: [type/concept, papers/scam-prevention, papers/computational-social-science]
@@ -18,7 +18,7 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/Scam_Town_Can_Scam_Education_Spread_Like_a_Vaccine.zh-CN]]：核心建模假设；模拟中可信广播覆盖 90% + 居民转述约使诈骗减少一半（该组合未做 live 检验）。
+- [[wiki/sources/2026-11/Scam_Town_Can_Scam_Education_Spread_Like_a_Vaccine.zh-CN]]：核心建模假设；模拟中可信广播覆盖 90% + 居民转述约使诈骗减少一半（该组合未做 live 检验）。
 
 ## 相关概念
 

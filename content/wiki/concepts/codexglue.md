@@ -3,7 +3,7 @@ id: concept:codexglue
 type: concept
 title: CodeXGLUE
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/code-intelligence, papers/benchmark]
@@ -18,7 +18,7 @@ CodeXGLUE 是面向程序理解与生成的 GLUE 式多任务基准，对标 NLP
 
 ## 在论文中的用法
 
-- [[wiki/sources/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：该基准的提出与全部评测结果（论文第 4 节表 4—表 13）。
+- [[wiki/sources/2026-11/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：该基准的提出与全部评测结果（论文第 4 节表 4—表 13）。
 
 ## 相关概念
 

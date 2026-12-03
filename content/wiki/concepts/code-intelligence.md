@@ -3,7 +3,7 @@ id: concept:code-intelligence
 type: concept
 title: 代码智能（Code Intelligence）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: atomic
 tags: [type/concept, papers/code-intelligence, papers/program-understanding, papers/program-generation]
@@ -18,8 +18,8 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：需求随开发者规模增长而上升；CodeXGLUE 把分散任务收敛到同一评测体系。
-- [[wiki/sources/LLMs_Cannot_Reliably_Identify_and_Reason_About_Security_Vulnerabilities_Yet_A_Comprehensive_Evaluation_Framework_and_Benchmarks]]：LLM 的代码理解/生成能力被用于漏洞修复建议，但可靠性存疑（见「研究问题」）。
+- [[wiki/sources/2026-11/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：需求随开发者规模增长而上升；CodeXGLUE 把分散任务收敛到同一评测体系。
+- [[wiki/sources/2026-11/LLMs_Cannot_Reliably_Identify_and_Reason_About_Security_Vulnerabilities_Yet_A_Comprehensive_Evaluation_Framework_and_Benchmarks]]：LLM 的代码理解/生成能力被用于漏洞修复建议，但可靠性存疑（见「研究问题」）。
 
 ## 相关概念
 

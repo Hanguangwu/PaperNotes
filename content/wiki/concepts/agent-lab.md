@@ -3,7 +3,7 @@ id: concept:agent-lab
 type: concept
 title: Agent Laboratory（自主研究智能体实验室）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/autonomous-research, papers/llm-agent]
@@ -18,7 +18,7 @@ Agent Laboratory 是 LLM 智能体实验室工作流单元，含三阶段循环�
 
 ## 在论文中的用法
 
-- [[wiki/sources/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：AgentRxiv 以 Agent Laboratory 为协作基础单元；单实验室约 40 代论文使 MATH-500 准确率从 70.2% 阶梯式升至 78.2%（SDA）。
+- [[wiki/sources/2026-11/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：AgentRxiv 以 Agent Laboratory 为协作基础单元；单实验室约 40 代论文使 MATH-500 准确率从 70.2% 阶梯式升至 78.2%（SDA）。
 
 ## 相关概念
 

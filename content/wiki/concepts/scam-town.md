@@ -3,7 +3,7 @@ id: concept:scam-town
 type: concept
 title: Scam Town（LLM 诈骗防治社区仿真）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/scam-prevention, papers/computational-social-science, papers/llm-agent]
@@ -18,7 +18,7 @@ Scam Town 是由大语言模型扮演每位居民的模拟社区：外部诈骗�
 
 ## 在论文中的用法
 
-- [[wiki/sources/Scam_Town_Can_Scam_Education_Spread_Like_a_Vaccine.zh-CN]]：仿真器本身是该工作的核心贡献，并配预承诺 live 对照（80 个 LLM 城镇）。
+- [[wiki/sources/2026-11/Scam_Town_Can_Scam_Education_Spread_Like_a_Vaccine.zh-CN]]：仿真器本身是该工作的核心贡献，并配预承诺 live 对照（80 个 LLM 城镇）。
 
 ## 相关概念
 

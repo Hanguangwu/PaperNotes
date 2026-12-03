@@ -3,7 +3,7 @@ id: concept:codebert
 type: concept
 title: CodeBERT
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/code-intelligence, papers/program-understanding]
@@ -18,7 +18,7 @@ CodeBERT 是 BERT 风格的代码-文本双模态预训练模型，用于需要�
 
 ## 在论文中的用法
 
-- [[wiki/sources/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：理解侧与序列转换侧（EncDec）编码器的主基线；其表示学习成果与 CodeXGLUE 评测载体同期出现、互为互补。
+- [[wiki/sources/2026-11/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：理解侧与序列转换侧（EncDec）编码器的主基线；其表示学习成果与 CodeXGLUE 评测载体同期出现、互为互补。
 
 ## 相关概念
 

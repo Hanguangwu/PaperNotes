@@ -3,7 +3,7 @@ id: concept:agent-rxiv
 type: concept
 title: AgentRxiv（智能体共享预印本服务器）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/autonomous-research, papers/multi-agent]
@@ -18,7 +18,7 @@ AgentRxiv 是面向 LLM 智能体实验室的**共享预印本服务器**：各�
 
 ## 在论文中的用法
 
-- [[wiki/sources/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：框架本身是该工作的核心贡献，已开源（https://AgentRxiv.github.io）。
+- [[wiki/sources/2026-11/AgentRxiv_Towards_Collaborative_Autonomous_Research.zh-CN]]：框架本身是该工作的核心贡献，已开源（https://AgentRxiv.github.io）。
 
 ## 相关概念
 

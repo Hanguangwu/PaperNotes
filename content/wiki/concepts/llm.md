@@ -3,7 +3,7 @@ id: concept:llm
 type: concept
 title: 大语言模型（LLM）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: atomic
 tags: [type/concept, papers/llm, papers/security]
@@ -18,7 +18,7 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/LLMs_Cannot_Reliably_Identify_and_Reason_About_Security_Vulnerabilities_Yet_A_Comprehensive_Evaluation_Framework_and_Benchmarks]]：即使最先进 LLM 在安全漏洞识别与推理上仍不鲁棒、推理不忠实，尚不能作为可靠通用安全助手；可行路径是 LLM 辅助层 + 静态分析/人工审核流水线。
+- [[wiki/sources/2026-11/LLMs_Cannot_Reliably_Identify_and_Reason_About_Security_Vulnerabilities_Yet_A_Comprehensive_Evaluation_Framework_and_Benchmarks]]：即使最先进 LLM 在安全漏洞识别与推理上仍不鲁棒、推理不忠实，尚不能作为可靠通用安全助手；可行路径是 LLM 辅助层 + 静态分析/人工审核流水线。
 
 ## 相关概念
 

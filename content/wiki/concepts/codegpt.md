@@ -3,7 +3,7 @@ id: concept:codegpt
 type: concept
 title: CodeGPT / CodeGPT-adapted
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/code-intelligence, papers/program-generation]
@@ -18,7 +18,7 @@ CodeGPT 是 GPT 风格在代码语料上继续预训练的生成模型，用于�
 
 ## 在论文中的用法
 
-- [[wiki/sources/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：生成侧主基线；复现建议中生成侧优先 CodeGPT-adapted 与 CodeBERT-EncDec。
+- [[wiki/sources/2026-11/CodeXGLUE_A_Machine_Learning_Benchmark_Dataset_for_Code_Understanding_and_Generation.zh-CN]]：生成侧主基线；复现建议中生成侧优先 CodeGPT-adapted 与 CodeBERT-EncDec。
 
 ## 相关概念
 

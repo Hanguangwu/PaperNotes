@@ -3,7 +3,7 @@ id: concept:jepa
 type: concept
 title: JEPA（联合嵌入预测架构）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: mechanism
 tags: [type/concept, papers/world-model]
@@ -18,7 +18,7 @@ JEPA（Joint-Embedding Predictive Architecture）是表征预测架构：不在�
 
 ## 在论文中的用法
 
-- [[wiki/sources/RSI-Anything_Unlocking_Recursive_Self-Improvement_with_World_Models]]：RSI-Anything 建立在 JEPA-Anything 的跨域预测基础之上，域侧只负责动作编码、结果读出与启用路径配置。
+- [[wiki/sources/2026-11/RSI-Anything_Unlocking_Recursive_Self-Improvement_with_World_Models]]：RSI-Anything 建立在 JEPA-Anything 的跨域预测基础之上，域侧只负责动作编码、结果读出与启用路径配置。
 
 ## 相关概念
 

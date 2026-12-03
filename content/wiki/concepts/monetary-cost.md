@@ -3,7 +3,7 @@ id: concept:monetary-cost
 type: concept
 title: 货币成本（Monetary Cost, MC）
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: mechanism
 tags: [type/concept, papers/chiplet, papers/computer-architecture]
@@ -18,7 +18,7 @@ cssclasses: [concept]
 
 ## 在论文中的用法
 
-- [[wiki/sources/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：在仅增加 14.3% MC 的前提下获得平均 1.98× 性能与 1.41× 能效提升，证明「架构-映射协同 + MC 目标」的可行性。
+- [[wiki/sources/2026-11/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：在仅增加 14.3% MC 的前提下获得平均 1.98× 性能与 1.41× 能效提升，证明「架构-映射协同 + MC 目标」的可行性。
 
 ## 相关概念
 

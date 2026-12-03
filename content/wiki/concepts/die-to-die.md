@@ -3,7 +3,7 @@ id: concept:die-to-die
 type: concept
 title: Die-to-Die（D2D）互连
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: mechanism
 tags: [type/concept, papers/chiplet, papers/computer-architecture]
@@ -18,7 +18,7 @@ Die-to-Die（D2D）互连是 Chiplet 架构中裸片（Die）之间的通信接�
 
 ## 在论文中的用法
 
-- [[wiki/sources/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：把 D2D 特性纳入货币成本（MC）模型；Layer-centric 编码使搜索器优先把高数据量层间依赖放在同一 Die 内或 D2D 带宽更充裕的路径上，显著降低通信瓶颈。
+- [[wiki/sources/2026-11/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：把 D2D 特性纳入货币成本（MC）模型；Layer-centric 编码使搜索器优先把高数据量层间依赖放在同一 Die 内或 D2D 带宽更充裕的路径上，显著降低通信瓶颈。
 
 ## 相关概念
 

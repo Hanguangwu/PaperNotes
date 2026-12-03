@@ -3,7 +3,7 @@ id: concept:sec-llm-holmes
 type: concept
 title: SecLLMHolmes
 created: 2026-11-25
-updated: 2026-11-27
+updated: 2026-12-03
 status: seedling
 layer: framework
 tags: [type/concept, papers/security, papers/vulnerability-detection]
@@ -18,7 +18,7 @@ SecLLMHolmes 是全自动评估框架，对 LLM 能否可靠识别并推理安�
 
 ## 在论文中的用法
 
-- [[wiki/sources/LLMs_Cannot_Reliably_Identify_and_Reason_About_Security_Vulnerabilities_Yet_A_Comprehensive_Evaluation_Framework_and_Benchmarks]]：框架本身是该工作的核心贡献（「创新点」第 1 条）。
+- [[wiki/sources/2026-11/LLMs_Cannot_Reliably_Identify_and_Reason_About_Security_Vulnerabilities_Yet_A_Comprehensive_Evaluation_Framework_and_Benchmarks]]：框架本身是该工作的核心贡献（「创新点」第 1 条）。
 
 ## 相关概念
 
