@@ -71,6 +71,21 @@ views:
         - 'note.month_status == "reading"'
     order:
       - file.name
+  - type: table
+    name: "最近阅读"
+    limit: 10
+    order:
+      - title
+      - read_month
+      - year
+      - paper_type
+      - venue
+      - tags
+    sort:
+      - property: read_month
+        direction: DESC
+      - property: file.name
+        direction: ASC
 ```
 
 ## 概念
