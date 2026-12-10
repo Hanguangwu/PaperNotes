@@ -81,7 +81,7 @@ views:
 
 ## 概念
 
-从 6 篇笔记中摘取的核心概念（其余笔记暂未建概念页），每页含定义、关键辨析、在论文中的用法与关联概念（双链）：
+从部分笔记中摘取的核心概念（其余笔记暂未建概念页），每页含定义、关键辨析、在论文中的用法与关联概念（双链）：
 
 - 体系结构（Gemini 笔记）：[[wiki/concepts/gemini]]（framework）、[[wiki/concepts/chiplet]]（mechanism）、[[wiki/concepts/die-to-die]]（mechanism）、[[wiki/concepts/layer-pipeline-mapping]]（mechanism）、[[wiki/concepts/monetary-cost]]（mechanism）
 - 代码智能（CodeXGLUE 笔记）：[[wiki/concepts/codexglue]]（framework）、[[wiki/concepts/code-intelligence]]（atomic）、[[wiki/concepts/codebert]]（framework）、[[wiki/concepts/codegpt]]（framework）、[[wiki/concepts/program-generation]]（atomic）
@@ -89,10 +89,11 @@ views:
 - 递归自我改进（RSI-Anything 笔记）：[[wiki/concepts/recursive-self-improvement]]（mechanism）、[[wiki/concepts/world-model]]（atomic）、[[wiki/concepts/jepa]]（mechanism）
 - 自主科研协作（AgentRxiv 笔记）：[[wiki/concepts/agent-lab]]（framework）、[[wiki/concepts/agent-rxiv]]（framework）
 - 诈骗防治仿真（Scam Town 笔记）：[[wiki/concepts/scam-town]]（framework）、[[wiki/concepts/vaccine-analogy]]（mechanism）
+- 星上自主（三篇卫星笔记）：[[wiki/concepts/onboard-autonomy]]（atomic）
 
 ## 阅读方法
 
-每条笔记包含两部分：**结构化速览**（frontmatter + 一句话总结 + 关键结果表）与**批判性分析**（深度分析、局限、
+每条笔记包含两部分：**结构化速览**（frontmatter + 一句话总结 + 关键结果/图表）与**批判性分析**（深度分析、局限、
 我的笔记）。建议先读 frontmatter 与一句话总结定位价值，再按需深入对应章节。
 
 - 新增笔记：复制 [`templates/source-template.md`](wiki/templates/source-template.md) 到 `wiki/sources/<YYYY-MM>/`，
@@ -101,10 +102,10 @@ views:
 
 ## 标签导航
 
-- **通信与卫星**：[#papers/communications](tags/papers/communications)、[#papers/satellite](tags/papers/satellite)、[#papers/6g](tags/papers/6g)、[#papers/non-terrestrial-networks](tags/papers/non-terrestrial-networks)
-- **空间计算与体系结构**：[#papers/space](tags/papers/space)、[#papers/computing](tags/papers/computing)、[#papers/computer-architecture](tags/papers/computer-architecture)、[#papers/chiplet](tags/papers/chiplet)、[#papers/dnn-accelerator](tags/papers/dnn-accelerator)
+- **通信与卫星**：[#papers/communications](tags/papers/communications)、[#papers/satellite](tags/papers/satellite)、[#papers/6g](tags/papers/6g)、[#papers/non-terrestrial-networks](tags/papers/non-terrestrial-networks)、[#papers/earth-observation](tags/papers/earth-observation)
+- **空间计算与体系结构**：[#papers/space](tags/papers/space)、[#papers/computing](tags/papers/computing)、[#papers/computer-architecture](tags/papers/computer-architecture)、[#papers/chiplet](tags/papers/chiplet)、[#papers/dnn-accelerator](tags/papers/dnn-accelerator)、[#papers/neural-architecture-search](tags/papers/neural-architecture-search)
 - **大模型与 Transformer**：[#papers/llm](tags/papers/llm)、[#papers/llm-architecture](tags/papers/llm-architecture)、[#papers/transformer](tags/papers/transformer)、[#papers/looped-transformer](tags/papers/looped-transformer)
-- **智能体与自主科研**：[#papers/ai](tags/papers/ai)、[#papers/llm-agent](tags/papers/llm-agent)、[#papers/multi-agent](tags/papers/multi-agent)、[#papers/autonomous-research](tags/papers/autonomous-research)
+- **智能体与自主科研**：[#papers/ai](tags/papers/ai)、[#papers/llm-agent](tags/papers/llm-agent)、[#papers/multi-agent](tags/papers/multi-agent)、[#papers/autonomous-research](tags/papers/autonomous-research)、[#papers/reinforcement-learning](tags/papers/reinforcement-learning)、[#papers/planning-scheduling](tags/papers/planning-scheduling)、[#papers/autonomous-systems](tags/papers/autonomous-systems)
 - **递归自我改进与世界模型**：[#papers/recursive-self-improvement](tags/papers/recursive-self-improvement)、[#papers/world-model](tags/papers/world-model)
 - **遥感与视觉**：[#papers/remote-sensing](tags/papers/remote-sensing)、[#papers/vision-language-model](tags/papers/vision-language-model)、[#papers/vision-transformer](tags/papers/vision-transformer)、[#papers/spiking-neural-network](tags/papers/spiking-neural-network)、[#papers/edge-inference](tags/papers/edge-inference)
 - **代码智能**：[#papers/code-intelligence](tags/papers/code-intelligence)、[#papers/benchmark](tags/papers/benchmark)、[#papers/program-understanding](tags/papers/program-understanding)、[#papers/program-generation](tags/papers/program-generation)
