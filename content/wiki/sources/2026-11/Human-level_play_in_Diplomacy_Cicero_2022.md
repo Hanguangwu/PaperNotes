@@ -11,7 +11,7 @@ paper_type: method
 paper_url: https://www.science.org/doi/10.1126/science.ade9097
 code: https://github.com/facebookresearch/diplomacy_cicero
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-10
 read_month: "2026-11"
 month_status: "done"
 tags: [papers/multi-agent, papers/language-models, papers/games]
@@ -77,6 +77,8 @@ Cicero 的核心是**可控对话模块 + 战略推理引擎**的闭环：
 3. **意图到语言映射**：将规划得到的行动意图映射为自然语言消息，生成服务于计划的对话。
 4. **反馈**：新消息进入对话历史，下一回合重新预测与规划。
 
+> ![](https://cdn.jsdelivr.net/gh/Hanguangwu/MyImageBed01/img/20261210194626298.png)
+>
 > **图 1. Cicero 架构**：Cicero 根据棋盘状态与对话预测各玩家可能行动，以此作为规划算法的起点，再将计划映射为自然语言消息。
 
 ### 关键技术点

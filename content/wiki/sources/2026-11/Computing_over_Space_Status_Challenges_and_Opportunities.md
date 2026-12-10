@@ -10,7 +10,7 @@ year: 2025
 paper_type: survey
 paper_url: https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2025.06.005
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-10
 read_month: "2026-11"
 month_status: "done"
 tags: [papers/computing, papers/space, papers/ai]
@@ -80,12 +80,17 @@ cssclasses: [paper]
 ### 架构演进与可靠性
 
 - **四阶段划分**：DES（独立嵌入式）→ IES（综合电子）→ EIS（外挂高性能计算）→ IIS（一体化智能，更低功耗/更小体积/更高性能）。
+
+> ![](https://cdn.jsdelivr.net/gh/Hanguangwu/MyImageBed01/img/20261210192629915.png)
+
 - **可靠性分析工具**：蒙特卡洛仿真、脆弱性分析、状态转移模型、可靠性框图、故障树分析；结合故障注入、辐照实验与系统测试。
 - **四层加固**：
   - 器件层：指令级时间冗余、多器件冗余（性能代价较大）
   - 系统架构层：关键模块冗余、冷/热备份、看门狗
   - 软件层：云原生、微内核提升 OS 可用性
   - 算法层：数据冗余、神经网络模型冗余以降低静默数据错误
+
+> ![](https://cdn.jsdelivr.net/gh/Hanguangwu/MyImageBed01/img/20261210192736808.png)
 
 ### 热控
 
@@ -97,6 +102,9 @@ cssclasses: [paper]
 
 - 已在极光1000-OSE 上落地：目标识别、云图判别、图像压缩，显著提升数据利用率。
 - **Jiguang VLLM**：多模态架构支持与地面操作员双向自然语言交互 + 遥感影像自动分析；通过蒸馏与量化适配星载弱算力与有限星地带宽，完成在轨文本问答验证。
+
+> ![](https://cdn.jsdelivr.net/gh/Hanguangwu/MyImageBed01/img/20261210193018542.png)
+
 - 未来方向：星间联邦学习（保护隐私的同时协同利用分布式数据）、可配置 VLLM（插入任务专用模块以提升适应性与持续进化能力）。
 
 ## 关键结果
