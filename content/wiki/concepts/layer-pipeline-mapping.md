@@ -19,6 +19,7 @@ Layer-Pipeline（LP）映射是把 DNN 的多层在空间上同时映射到加�
 ## 在论文中的用法
 
 - [[wiki/sources/2026-11/Gemini_Mapping_and_Architecture_Co_exploration_for_Large_scale_DNN_Chiplet_Accelerators]]：定义 LP 空间映射的 Layer-centric 编码，与可配置硬件模板联合搜索；基线采用 SOTA Tangram LP 映射。
+- [[wiki/sources/2026-12/Tangram_Optimized_Coarse-Grained_Dataflow_for_Scalable_NN_Accelerators]]：LP 映射的原始出处。用 loop transformation 统一表达粗粒度数据流，层内以 buffer sharing dataflow 消除共享数据重复、层间以 alternate layer loop ordering 对齐中间 fmap 的访问粒度，并把层间流水扩展到复杂 DAG。
 
 ## 相关概念
 
