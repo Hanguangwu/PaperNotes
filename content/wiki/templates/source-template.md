@@ -12,6 +12,8 @@ paper_url: <论文 PDF 链接>
 code: <代码仓库链接；无则省略>
 created: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
+read_month: "<YYYY-MM>"           # 与所在月份目录一致
+month_status: "done"              # 完成后写 done；仍在校订可写 reading
 tags: [<主题标签>]
 cssclasses: [paper]
 ---

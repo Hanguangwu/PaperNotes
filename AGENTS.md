@@ -17,7 +17,7 @@ content/
     └── templates/      ← 条目模板（不发布，供 AI 参考）
 ```
 
-- 论文笔记：`content/wiki/sources/<YYYY-MM>/<文件名>.md`，按阅读月份（frontmatter 的 `read_month`）分目录；文件名与论文相关，使用下划线连接。
+- 论文笔记：`content/wiki/sources/<YYYY-MM>/<文件名>.md`，按阅读月份（frontmatter 的 `read_month`）分目录；文件名用英文标题，空格改下划线、去掉冒号等符号（如 `From_Human_Intent_to_In_Orbit_Action_A_Self_Learning_...md`），新笔记不加 `.zh-CN` 后缀。
 - 模板目录 `wiki/templates/` 已被构建忽略，不会发布。
 - 页面间用完整路径双链，必须包含月份目录，例如 `[[wiki/sources/<YYYY-MM>/<文件名>]]`；Bases 中由 `file.name` 自动链接笔记页。
 
@@ -40,6 +40,8 @@ paper_url: <PDF 链接>
 code: <代码仓库>         # 无则省略
 created: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
+read_month: "<YYYY-MM>"  # 决定所在月份目录与 Bases 分组
+month_status: "<done | reading>"
 tags: [<主题标签>]
 cssclasses: [paper]
 ---
@@ -48,6 +50,7 @@ cssclasses: [paper]
 约定：
 
 - `paper_id` 创建后**不可更改**；`updated` 每次修改都要更新。
+- `read_month` 取整理当月（`YYYY-MM`），与所在目录名一致；`month_status` 完成后写 `done`。
 - 未知字段**整行省略**，不要写空值或 `null`。
 - `cssclasses: [paper]` 必须保留，页面才应用论文样式。
 - 元信息只写在 frontmatter；正文**不要**再出现「核心信息」区块，也不要重复 H1（标题由 `article-title` 组件渲染）。
@@ -116,8 +119,10 @@ cssclasses: [paper]
 
 ### 新增论文笔记（最常见）
 
+> 推荐直接调用 `paper-note` skill（`.opencode/skill/paper-note/`），它封装了下述流程、章节写作规范与配图占位规则；手动操作时按下面步骤执行。
+
 1. 读取论文，提取 `title`、`alias`、`paper_id`、`arxiv`、`authors`、`institution`、`venue`、`year`、`paper_type`、`paper_url`、`code`。
-2. 按 `templates/source-template.md` 创建 `content/wiki/sources/<YYYY-MM>/<短名>.md`。**文件名用短 slug（如 `agentrxiv-2025.md`），长标题只写进 `title` 字段**（URL = 文件名 slugify，与 title 无关）；专有图片放 `content/wiki/sources/<YYYY-MM>/<短名>_images/`，正文引用 `![x](<短名>_images/figure_1.png)`。
+2. 按 `templates/source-template.md` 创建 `content/wiki/sources/<YYYY-MM>/<英文标题>.md`：文件名取英文标题，空格换 `_`、去掉 `: , ?` 等符号，例如 `From_Human_Intent_to_In_Orbit_Action_A_Self_Learning_...md`（URL 由文件名 slugify 得到，与 `title` 无关）；配图走图床 CDN，正文先写 `<!-- 待上图：图 6 …（PDF 第 7 页） -->` 占位，上传后替换为 `![](https://cdn.jsdelivr.net/gh/...)`，不再建本地 `_images/` 目录。
 3. 按固定章节顺序写正文，确保「一句话总结」可折叠 callout（`> [!abstract]+ 一句话总结`）与 BibTeX。
 4. 若笔记引入重要概念，按 `templates/concept-template.md` 在 `content/wiki/concepts/` 建概念页，并在概念页「在论文中的用法」与「相关概念」中双链对应论文/概念。
 5. `papers.base` 为全局视图，无需手动更新列表。
